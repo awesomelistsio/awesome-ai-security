@@ -60,6 +60,7 @@ Resources for securing agents that use tools, install extensions, and act with a
 - [Learned Behavior as Ambient Authority](https://arxiv.org/abs/2612.07857) – Research paper (El Yagoubi, Quintero & Al Mallah, arXiv:2612.07857) showing self-evolving agents' learned behavior acts as ambient authority across authorization contexts, and confining it by binding learned artifacts to policy keys.
 - [OWASP Agentic Skills Top 10](https://owasp.org/www-project-agentic-skills-top-10/) – Risk taxonomy and mitigation guidance for malicious and vulnerable AI agent skills.
 - [Snyk Agent Scan](https://github.com/snyk/agent-scan) – Scanner for agent skills, MCP servers, and agent configurations.
+- [Webin AI Ignore Guard](https://github.com/webinstudio-plugins/webin-ai-ignore-guard) – Offline .cursorignore, .claudeignore, .aiignore, and .env secret-leak auditor for VS Code, Cursor, Windsurf, CLI, and GitHub Actions with 29 secret detectors and one-click hardening.
 
 ## Data Security & Poisoning
 
