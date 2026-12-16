@@ -59,6 +59,7 @@ Resources for securing agents that use tools, install extensions, and act with a
 - [HOL Guard](https://github.com/hashgraph-online/hol-guard) – Local-first security layer for reviewing agent actions, managing approvals, and detecting risky tools, plugins, and skills.
 - [Learned Behavior as Ambient Authority](https://arxiv.org/abs/2612.07857) – Research paper (El Yagoubi, Quintero & Al Mallah, arXiv:2612.07857) showing self-evolving agents' learned behavior acts as ambient authority across authorization contexts, and confining it by binding learned artifacts to policy keys.
 - [OWASP Agentic Skills Top 10](https://owasp.org/www-project-agentic-skills-top-10/) – Risk taxonomy and mitigation guidance for malicious and vulnerable AI agent skills.
+- [REVENANT](https://github.com/Insider77Circle/REVENANT) – Governed learning layer for the ARTEX autonomous pentest framework: passively studies hostile fork ecosystems to build detection for this tooling class, with adoption gated on held-out benchmarks and recorded owner approval. Defensive research only.
 - [Snyk Agent Scan](https://github.com/snyk/agent-scan) – Scanner for agent skills, MCP servers, and agent configurations.
 
 ## Data Security & Poisoning
