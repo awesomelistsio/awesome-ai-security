@@ -56,6 +56,7 @@ Resources for securing agents that use tools, install extensions, and act with a
 
 - [AgentGateway](https://github.com/agentgateway/agentgateway) – Open-source gateway providing authentication, authorization, and policy controls for agent, LLM, and MCP connectivity.
 - [Aguara](https://github.com/garagon/aguara) – Static analysis of agent instructions, skills, MCP configurations, and software supply-chain risks.
+-  [antiRea](https://github.com/dankezo/antiRea) – Per-identity dataset metering and advisory abuse signals (bulk extraction, scheduler herds, seat squatting) for host apps facing coordinated bot/agent abuse; the host app makes the final decision. MIT, zero runtime dependencies.
 - [HOL Guard](https://github.com/hashgraph-online/hol-guard) – Local-first security layer for reviewing agent actions, managing approvals, and detecting risky tools, plugins, and skills.
 - [Learned Behavior as Ambient Authority](https://arxiv.org/abs/2612.07857) – Research paper (El Yagoubi, Quintero & Al Mallah, arXiv:2612.07857) showing self-evolving agents' learned behavior acts as ambient authority across authorization contexts, and confining it by binding learned artifacts to policy keys.
 - [OWASP Agentic Skills Top 10](https://owasp.org/www-project-agentic-skills-top-10/) – Risk taxonomy and mitigation guidance for malicious and vulnerable AI agent skills.
